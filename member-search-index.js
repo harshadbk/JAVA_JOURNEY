@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"<Unnamed>","c":"example","l":"example()","u":"%3Cinit%3E()"},{"p":"<Unnamed>","c":"example","l":"main(String[])","u":"main(java.lang.String[])"}];updateSearchResults();
